@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.Disposable
 import com.intellij.openapi.ui.Splitter
@@ -90,14 +90,14 @@ class SplitAnimator : Disposable {
       return 1.0 - x * x * x
     }
 
+    companion object {
+      private const val MAX_ANIMATION_MS = 500
+      private const val MIN_PROPORTION_DELTA = 0.001f
+    }
+
     private data class Transition(
       val splitter: Splitter,
       val from: Float,
       val to: Float,
     )
-
-    companion object {
-      private const val MAX_ANIMATION_MS = 500
-      private const val MIN_PROPORTION_DELTA = 0.001f
-    }
 }

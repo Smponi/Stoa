@@ -1,7 +1,7 @@
 <idea-plugin>
-    <id>com.smponias.stoa</id>
+    <id>com.smponi.stoa</id>
     <name>Stoa</name>
-    <vendor>smponias</vendor>
+    <vendor>Philipp Smponias</vendor>
 
     <description><![CDATA[
         <p>Stoa gives the editor pane you are working in more horizontal space.</p>
@@ -18,11 +18,11 @@
     <depends>com.intellij.modules.platform</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <postStartupActivity implementation="com.smponias.stoa.StoaStartupActivity"/>
+        <postStartupActivity implementation="com.smponi.stoa.StoaStartupActivity"/>
         <applicationConfigurable
-                id="com.smponias.stoa.settings"
+                id="com.smponi.stoa.settings"
                 parentId="appearance"
                 displayName="Stoa"
-                instance="com.smponias.stoa.StoaConfigurable"/>
+                instance="com.smponi.stoa.StoaConfigurable"/>
     </extensions>
 </idea-plugin>

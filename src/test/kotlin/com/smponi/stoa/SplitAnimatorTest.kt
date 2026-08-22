@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.ui.Splitter
 import java.awt.BorderLayout

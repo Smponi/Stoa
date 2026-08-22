@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.application.ApplicationManager
 import com.intellij.openapi.components.BaseState

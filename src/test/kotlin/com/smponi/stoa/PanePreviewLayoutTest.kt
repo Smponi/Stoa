@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.components.service
 import com.intellij.openapi.project.Project

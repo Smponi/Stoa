@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.Disposable
 import com.intellij.openapi.application.ApplicationManager

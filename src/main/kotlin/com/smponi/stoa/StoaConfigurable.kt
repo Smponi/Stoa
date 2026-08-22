@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 import com.intellij.openapi.editor.colors.EditorColorsManager
 import com.intellij.openapi.options.BoundConfigurable

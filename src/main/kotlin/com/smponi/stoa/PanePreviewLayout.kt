@@ -1,4 +1,4 @@
-package com.smponias.stoa
+package com.smponi.stoa
 
 /** Shared preview math that mirrors Stoa's equal-weight pane balancing. */
 internal object PanePreviewLayout {
