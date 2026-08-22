@@ -1,0 +1,28 @@
+<idea-plugin>
+    <id>com.smponias.stoa</id>
+    <name>Stoa</name>
+    <vendor>smponias</vendor>
+
+    <description><![CDATA[
+        <p>Stoa gives the editor pane you are working in more horizontal space.</p>
+        <p>As focus moves between horizontal editor splits, Stoa smoothly rebalances the layout
+        while keeping every inactive pane visible and within reach.</p>
+        <ul>
+            <li>Works with mouse, keyboard, and IdeaVim focus changes</li>
+            <li>Supports any number of horizontal editor panes</li>
+            <li>Offers configurable pane weight and transition speed</li>
+            <li>Runs locally without reading files, network access, or telemetry</li>
+        </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <postStartupActivity implementation="com.smponias.stoa.StoaStartupActivity"/>
+        <applicationConfigurable
+                id="com.smponias.stoa.settings"
+                parentId="appearance"
+                displayName="Stoa"
+                instance="com.smponias.stoa.StoaConfigurable"/>
+    </extensions>
+</idea-plugin>
