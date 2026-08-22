@@ -65,6 +65,7 @@ class FocusPaneController(
         return
       }
 
+      if (disposed || project.isDisposed) return
       if (started) return
       started = true
       focusManager.addPropertyChangeListener("permanentFocusOwner", focusListener)
