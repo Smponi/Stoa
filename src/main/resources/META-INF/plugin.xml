@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.smponi.stoa</id>
     <name>Stoa</name>
-    <vendor>Philipp Smponias</vendor>
+    <vendor>Smponi</vendor>
 
     <description><![CDATA[
         <p>Stoa gives the editor pane you are working in more horizontal space.</p>
